@@ -1,0 +1,10 @@
+Bienvenidos al repositorio de código de cumplimiento de asistencias del equipo Bestias Binarias para la tecnicatura. Aquí encontrarán una colección de implementaciones en Java, Python y JavaScript diseñadas para facilitar el seguimiento y control de las asistencias en el ámbito de las clases en la tecnicatura.
+
+Nuestro objetivo principal es proporcionar el código fuente, la administración de proyectos scrum y las soluciones a los ejercicios planteados que permitan a los profesores corroborar  el proceso de registro de asistencias, simplificando así la tarea administrativa y brindando una mayor transparencia en el control de asistencia de los estudiantes.
+
+En este repositorio, encontrarán diversas implementaciones que fuimos abordando en cada una de las clases, abarcan desde fundamentos intermedios de programación a sistemas básicos de CRUD como también soluciones más avanzadas con funcionalidades adicionales. Cada una de ellas ha sido desarrollada teniendo en cuenta las mejores prácticas de programación y está diseñada para ser fácilmente personalizable y adaptable a las necesidades específicas de quien desee utilizarlo. 
+
+Nos enorgullece poder contribuir al campo de la educación mediante la creación de soluciones tecnológicas que simplifiquen y optimicen el proceso de control de asistencias. Esperamos que este repositorio sea de gran utilidad para profesores, administradores y estudiantes, y los invitamos a colaborar, realizar sugerencias y contribuir con nuevas mejoras para enriquecer aún más este proyecto.
+
+¡Gracias por visitar nuestro repositorio de código de cumplimiento de asistencias para la tecnicatura! Estamos emocionados de compartir estas implementaciones con ustedes y esperamos que sean de gran utilidad en su institución educativa.                                                                                                                                               
+                                                                                                               Saludos atentamente Bestias Binarias. 
